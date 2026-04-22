@@ -1,0 +1,9 @@
+.idea/
+node_modules/
+videoconference/node_modules/
+videoconference/client/node_modules/
+videoconference/server/node_modules/
+.env
+.env.*
+dist/
+build/
